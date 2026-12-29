@@ -24,7 +24,7 @@ nav .tel{color:var(--sage);font-weight:600}
 .btnrow{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-block;padding:11px 20px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.95rem}
 .btn.solid{background:var(--sage);color:#20241f;border:1px solid var(--sage)}
-.btn.ghost{border:1px solid var(--line);color:var(--cream);background:transparent}
+.btn.ghost{border:1px solid currentColor;color:inherit;background:transparent}
 .btn.dark{background:var(--slate);color:var(--cream);border:1px solid var(--slate)}
 section{padding:44px 0}
 section.alt{background:#e9e4d7}
