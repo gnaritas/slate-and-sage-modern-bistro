@@ -1,0 +1,54 @@
+{
+ "slug": "slate-and-sage-modern-bistro",
+ "biz": "Slate & Sage Modern Bistro",
+ "detail_name": "Slate \\u0026 Sage",
+ "matched_name": "Slate & Sage",
+ "matched_addr": "11 Central Square, Keene, NH 03431",
+ "fid": "0x89e175b0e1448e09:0x34614e9d31682cc",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-28T23:44:59-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJOpyGa5r_o2DnlPUCwC27e9e_SQ_DyJuLVD-QD--qLSrouri7AWx_vSzo812ICBZZ_OcfTCYosyY1cqRTX1YIuoOoDriD4flKLV9MzhDWdxeKpdAg4MWfl39Ym636is3eEKrw7nuSJHA=w900-h675-p-k-no",
+   "bytes": 48699,
+   "w": 900,
+   "h": 675,
+   "sha256": "df3337e5ea353a5f"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuqAOY76ncMeHE7WeAElgFhgaq58Uak_ZFsJx1ms24dbGq9EV70xGsjkVws4nypk_ALDzQogVYG5FRUGr2F7FSTDQuqKL07OdOpXHVIu3m_f9GcgJ0CMN2R-fdqXoPbr54lz_QpQmaEThP=w900-h675-p-k-no",
+   "bytes": 133576,
+   "w": 900,
+   "h": 675,
+   "sha256": "4e7984ed70454b1f"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiu3WKTKvEMx-RNSSpS8MaYJF4Ib7kU1mA7TyQB4suI64Nv4jCtb7t2dnztOuP5gGObelYHPun7KnJ9JooTLDb2ww9uqa-K6vEP1ublJS9iQI55M8scMT2MylQSMElAzwrJH1XYn7lXZMhf=w900-h675-p-k-no",
+   "bytes": 81328,
+   "w": 900,
+   "h": 675,
+   "sha256": "cc8f81a98bb92f00"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7U7S5R9woWs3wmyuast2yWJ-2-c90I-RSzMa18xO_TUZeDZqa3vM-b5aWd0hgdpl4neL7QA6XK-85vz1-7Jn5ixoEjYTEjtA7NsUlSKORxw1FWMFAULLrGTgTMFeAMt0AufeZercRG4GZ=w900-h675-p-k-no",
+   "bytes": 88021,
+   "w": 900,
+   "h": 675,
+   "sha256": "c97b6c06c0a2503c"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQiODkDyPNgVa32IjDOTMmIHolf_vQYplyM3VsMFjBz-8mW4PhzprKHaULIIZQpCaa_ryW58OimLCF_Wli-ALJZ3GcmI4eB5UWq6Q0H8CcVTqSuC3_em-P0VSP34kmBYkgK-smzorZAwAr=w900-h675-p-k-no",
+   "bytes": 131065,
+   "w": 900,
+   "h": 675,
+   "sha256": "821c403c2eb02965"
+  }
+ ],
+ "photos_available_on_listing": 5
+}
