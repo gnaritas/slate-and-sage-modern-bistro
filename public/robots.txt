@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://slate-and-sage-modern-bistro.firstdayopen.com/sitemap.xml
