@@ -1,7 +1,8 @@
 /* Slate & Sage Modern Bistro — Keene NH. Hand-rolled, no builder runtime. */
 :root{--slate:#252a28;--slate2:#1b1f1e;--sage:#9aab8c;--sage2:#77896a;--cream:#f1ece1;--cream2:#c8c3b4;--line:#3a403d}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--cream);color:#2c312f;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+body{background:var(--cream);color:#2c312f;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column;min-height:100vh}
+main{flex:1}
 h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:.01em}
 a{color:var(--sage2)}
 .skip{position:absolute;left:-9999px}
